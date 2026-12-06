@@ -4,7 +4,7 @@
   <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
 <style>
-  .tile { opacity: 0; animation: up .5s ease forwards; }
+  .tile { animation: up .5s ease both; }
   @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 </style>
 <rect width="1200" height="560" rx="24" fill="#0B0614"/>

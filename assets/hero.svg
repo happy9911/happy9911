@@ -13,7 +13,7 @@
   .blob { animation: drift 14s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
   .b2 { animation-duration: 18s; } .b3 { animation-duration: 22s; }
   @keyframes drift { 0% { transform: translate(0,0) scale(1); } 100% { transform: translate(60px,-30px) scale(1.25); } }
-  .ln { opacity: 0; animation: show .4s ease forwards; }
+  .ln { animation: show .4s ease both; }
   @keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
   .cursor { animation: blink 1s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
@@ -21,7 +21,7 @@
   @keyframes pulse { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.35); } }
   .net line { stroke: url(#edge); stroke-opacity: .45; stroke-width: 1.5; stroke-dasharray: 6 6; animation: flow 3s linear infinite; }
   @keyframes flow { to { stroke-dashoffset: -24; } }
-  .fade { opacity: 0; animation: show .8s ease forwards; }
+  .fade { animation: show .8s ease both; }
 </style>
 <g clip-path="url(#clip)">
   <rect width="1200" height="440" fill="#0B0614"/>
