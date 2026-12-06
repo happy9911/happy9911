@@ -52,10 +52,6 @@ Frontend projects from learning the ropes, such as a QR-code canteen ordering id
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=happy9911&bg_color=0D1117&color=E6DAEC&line=8E2DE2&point=F06810&area=true&area_color=8E2DE2&hide_border=true&custom_title=Contributions%20this%20month" alt="Contribution graph" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/happy9911/happy9911/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/happy9911/happy9911/output/github-snake.svg" />
