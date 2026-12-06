@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/happy9911">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=24&duration=3200&pause=900&color=F06810&center=true&vCenter=true&width=640&lines=Building+SPINDO+%F0%9F%8F%A0+home+services+%2B+care;Full-stack%3A+TypeScript+%C2%B7+React+%C2%B7+React+Native;APIs%2C+payments%2C+dashboards+and+mobile+apps;Shipping+something+every+day+%F0%9F%9A%80" alt="What I do" />
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=24&duration=3200&pause=900&color=F06810&center=true&vCenter=true&width=640&lines=Building+SPINDO+home+services+%2B+care;Full-stack%3A+TypeScript+%C2%B7+React+%C2%B7+React+Native;APIs%2C+payments%2C+dashboards+and+mobile+apps;Shipping+something+every+day" alt="What I do" />
   </a>
 </p>
 
@@ -15,22 +15,22 @@
 
 ---
 
-## 🏠 Currently building: SPINDO
+## Currently building: SPINDO
 
 **An on-demand home services and attendant care marketplace for Delhi.** Electricians, plumbers, cleaners and medical attendants, verified and booked in a few taps.
 
 | | |
 |---|---|
-| 📱 **One mobile app** | Customers book; professionals get jobs, start them with a customer code and see their earnings |
-| 🛠️ **Ops console** | Dispatch, ID checks, payouts and refunds that need two approvals, a full audit log |
-| 💳 **Payments** | Razorpay links with signed webhooks and a double-entry ledger in paise |
-| 🔒 **Privacy first** | Encrypted KYC documents and role-based access, built for India's DPDP Act |
+| **One mobile app** | Customers book; professionals get jobs, start them with a customer code and see their earnings |
+| **Ops console** | Dispatch, ID checks, payouts and refunds that need two approvals, a full audit log |
+| **Payments** | Razorpay links with signed webhooks and a double-entry ledger in paise |
+| **Privacy first** | Encrypted KYC documents and role-based access, built for India's DPDP Act |
 
 `TypeScript` · `Next.js` · `Expo / React Native` · `Fastify` · `PostgreSQL` · `Drizzle` · `Zod` · `three.js`
 
 ---
 
-## 🧰 Tech I work with
+## Tech I work with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,html,css,tailwind&perline=9" alt="Languages and frameworks" /><br/>
@@ -39,13 +39,13 @@
 
 ---
 
-## 🌱 Before SPINDO
+## Before SPINDO
 
 Frontend projects from learning the ropes, such as a QR-code canteen ordering idea and portfolio sites, are in my [repositories](https://github.com/happy9911?tab=repositories).
 
 ---
 
-## 📈 Activity
+## Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=happy9911&hide_border=true&background=1A0B2E&stroke=8E2DE2&ring=F06810&fire=F06810&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F06810&sideLabels=E6DAEC&dates=B9A6C9&border_radius=12" alt="GitHub streak" />
