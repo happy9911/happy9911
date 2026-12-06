@@ -48,7 +48,7 @@ Frontend projects from learning the ropes, such as a QR-code canteen ordering id
 ## 📈 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=happy9911&theme=radical&hide_border=true&background=0D1117&ring=F06810&fire=F06810&currStreakLabel=F06810" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=happy9911&hide_border=true&background=1A0B2E&stroke=8E2DE2&ring=F06810&fire=F06810&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F06810&sideLabels=E6DAEC&dates=B9A6C9&border_radius=12" alt="GitHub streak" />
 </p>
 
 <p align="center">
